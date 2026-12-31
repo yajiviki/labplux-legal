@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="112" viewBox="0 0 420 112" role="img" aria-labelledby="title desc">
+  <title id="title">LabPlux</title>
+  <desc id="desc">LabPlux wordmark with a navy and teal LP mark</desc>
+  <rect width="96" height="96" x="4" y="8" rx="22" fill="#0b9292"/>
+  <path d="M27 30h15v39h27v14H27z" fill="#fff"/>
+  <path d="M48 30h18c15 0 24 8 24 21s-9 21-24 21H63v-13h3c6 0 9-3 9-8s-3-8-9-8h-3v47H48z" fill="#fff" opacity=".9"/>
+  <text x="122" y="55" fill="#071c2d" font-family="Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="1">LabPlux</text>
+  <text x="124" y="82" fill="#087f83" font-family="Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.4">CONNECTING CARE. DELIVERING TRUST.</text>
+</svg>
