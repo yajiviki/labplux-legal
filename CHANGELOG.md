@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0 — 31 December 2026
+
+- Finalised the Privacy Policy with the publisher-approved identity, public contact, enabled features and retention/deletion wording.
+- Updated the contact and manual account/data-deletion request pages, with the 30-day Drive cleanup clearly described as planned rather than active.
+- Updated the portal landing page and public policy version. Terms and Conditions remain an unapproved draft.
+
 ## 0.1-draft — 31 December 2026
 
 Initial standalone legal portal draft for developer review.

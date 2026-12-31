@@ -7,10 +7,10 @@ This project is intentionally independent of the LabPlux mobile API source. It c
 ## Included pages
 
 - `index.html` — portal landing page and navigation cards.
-- `privacy.html` — draft Privacy Policy with a responsive table of contents.
+- `privacy.html` — published Privacy Policy v1.0 with a responsive table of contents.
 - `terms.html` — draft Terms and Conditions.
-- `account-deletion.html` — public account and data deletion guidance. It explicitly does not claim that a deletion workflow is implemented.
-- `contact.html` — support, privacy, deletion and developer contact areas with unconfirmed values clearly marked.
+- `account-deletion.html` — public account and data deletion guidance. Describes the approved manual request process; it is not an automatic deletion service.
+- `contact.html` — support, privacy, deletion and developer contact areas with the publisher-approved public contact.
 
 ## Central policy configuration
 
@@ -37,7 +37,7 @@ Then open `http://localhost:8080/`. No build step is required. Check the pages a
 
 ## GitHub Pages deployment
 
-Do not publish this portal until the developer has reviewed and approved the policy content and resolved every publication blocker in `STATUS.md`.
+The existing GitHub Pages hosting serves the approved Privacy Policy, contact and manual data-deletion guidance. Terms remain a separate draft. Review STATUS.md for the remaining implementation and app-release checks.
 
 1. Create a new GitHub repository named `labplux-legal`.
 2. Keep this project’s files at the repository root, then commit and push them to the `main` branch.
@@ -56,7 +56,7 @@ Do not publish this portal until the developer has reviewed and approved the pol
 
 ## Google Play Data Safety review checklist
 
-Complete this checklist from the final mobile application and production configuration, not from this draft alone:
+Complete this checklist from the final mobile application and production configuration, not from the policy alone:
 
 - [ ] Confirm the legal developer/organisation name and official support/privacy/deletion channels.
 - [ ] Confirm account data collected: staff identity, account identifier, role/lab scope, phone/mobile and any other profile fields.
@@ -71,8 +71,8 @@ Complete this checklist from the final mobile application and production configu
 - [ ] Implement and test the account/data deletion workflow, or accurately disclose the approved manual process.
 - [ ] Confirm security practices declared in Play Console; this portal does not claim encryption guarantees, certifications or regulatory compliance.
 - [ ] Confirm the standalone HTTPS Privacy Policy and account deletion URLs work without login and without JavaScript.
-- [ ] Have the developer or organisation approve the final policy and Terms before submission.
+- [ ] Check that the approved Privacy Policy matches the production app. Review and approve the separately drafted Terms before relying on them.
 
 ## Evidence boundary
 
-The initial draft was based on the accessible LabPlux API repository. It found PostgreSQL-backed authentication/session functions, appointment and client fields, FCM notification code, and a private Google Drive attachment adapter. It did not find WhatsApp, Gmail or n8n references in that repository, and it did not include the mobile client source or confirm production provider configuration. Those gaps are recorded as blockers rather than filled with assumptions.
+The initial draft was based on the accessible LabPlux API repository. It found PostgreSQL-backed authentication/session functions, appointment and client fields, FCM notification code, and a private Google Drive attachment adapter. It did not find WhatsApp, Gmail or n8n references in that repository, and it did not include the mobile client source or confirm production provider configuration. The publisher subsequently confirmed the active device/location and sharing workflows and approved the retention wording. The remaining independent release-verification checks are recorded in STATUS.md.

@@ -1,16 +1,12 @@
-/*
- * Central display configuration for the LabPlux Legal Portal.
- * Replace only confirmed values before publication. Do not place secrets,
- * patient information, API keys or database credentials in this file.
- */
+/* LabPlux privacy portal display configuration; public contact information only. */
 window.LabPluxPolicy = Object.freeze({
   applicationName: 'LabPlux',
   tagline: 'Connecting Care. Delivering Trust.',
-  developerName: 'Developer confirmation required',
-  supportEmail: '',
-  privacyEmail: '',
-  deletionContact: '',
-  policyVersion: '0.1-draft',
-  effectiveDate: 'Pending developer confirmation',
+  developerName: 'Vijay Anand, Rosh InfoTech, Chennai, India',
+  supportEmail: 'vijayanand.natrajan@gmail.com',
+  privacyEmail: 'vijayanand.natrajan@gmail.com',
+  deletionContact: 'vijayanand.natrajan@gmail.com',
+  policyVersion: '1.0',
+  effectiveDate: '31 December 2026',
   lastUpdatedDate: '31 December 2026',
 });
